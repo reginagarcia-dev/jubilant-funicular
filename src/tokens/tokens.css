@@ -1,0 +1,130 @@
+:root {
+  /* Color — brand */
+  --gds-color-brand-50: #eef6f2;
+  --gds-color-brand-100: #d5e9df;
+  --gds-color-brand-200: #a9d3bf;
+  --gds-color-brand-300: #7cbc9e;
+  --gds-color-brand-400: #4ea57e;
+  --gds-color-brand-500: #2f8a63;
+  --gds-color-brand-600: #246e4f;
+  --gds-color-brand-700: #1b533c;
+  --gds-color-brand-800: #12382a;
+  --gds-color-brand-900: #0a1f17;
+
+  /* Color — neutrals */
+  --gds-color-neutral-0: #ffffff;
+  --gds-color-neutral-50: #f7f7f5;
+  --gds-color-neutral-100: #ecece8;
+  --gds-color-neutral-200: #d8d8d2;
+  --gds-color-neutral-300: #b9b9b0;
+  --gds-color-neutral-400: #919188;
+  --gds-color-neutral-500: #6f6f67;
+  --gds-color-neutral-600: #55554f;
+  --gds-color-neutral-700: #3f3f3b;
+  --gds-color-neutral-800: #2a2a27;
+  --gds-color-neutral-900: #171715;
+  --gds-color-neutral-950: #0c0c0b;
+
+  /* Color — semantic */
+  --gds-color-danger-500: #c53b3b;
+  --gds-color-danger-600: #a12e2e;
+  --gds-color-success-500: #2f8a63;
+  --gds-color-warning-500: #c48a1a;
+
+  /* Typography */
+  --gds-font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --gds-font-display: "Fraunces", "Times New Roman", serif;
+  --gds-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --gds-font-size-xs: 0.75rem;
+  --gds-font-size-sm: 0.875rem;
+  --gds-font-size-md: 1rem;
+  --gds-font-size-lg: 1.125rem;
+  --gds-font-size-xl: 1.25rem;
+  --gds-font-size-2xl: 1.5rem;
+  --gds-font-size-3xl: 1.875rem;
+  --gds-font-size-4xl: 2.25rem;
+
+  --gds-font-weight-regular: 400;
+  --gds-font-weight-medium: 500;
+  --gds-font-weight-semibold: 600;
+  --gds-font-weight-bold: 700;
+
+  --gds-line-height-tight: 1.2;
+  --gds-line-height-snug: 1.35;
+  --gds-line-height-normal: 1.5;
+
+  /* Spacing (4px scale) */
+  --gds-space-0: 0;
+  --gds-space-1: 0.25rem;
+  --gds-space-2: 0.5rem;
+  --gds-space-3: 0.75rem;
+  --gds-space-4: 1rem;
+  --gds-space-5: 1.25rem;
+  --gds-space-6: 1.5rem;
+  --gds-space-8: 2rem;
+  --gds-space-10: 2.5rem;
+  --gds-space-12: 3rem;
+  --gds-space-16: 4rem;
+
+  /* Radius */
+  --gds-radius-none: 0;
+  --gds-radius-sm: 0.25rem;
+  --gds-radius-md: 0.5rem;
+  --gds-radius-lg: 0.75rem;
+  --gds-radius-full: 9999px;
+
+  /* Borders & focus */
+  --gds-border-width: 1px;
+  --gds-focus-ring: 0 0 0 3px color-mix(in srgb, var(--gds-color-brand-500) 35%, transparent);
+
+  /* Motion */
+  --gds-duration-fast: 120ms;
+  --gds-duration-normal: 200ms;
+  --gds-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Semantic aliases */
+  --gds-color-bg: var(--gds-color-neutral-0);
+  --gds-color-bg-subtle: var(--gds-color-neutral-50);
+  --gds-color-fg: var(--gds-color-neutral-900);
+  --gds-color-fg-muted: var(--gds-color-neutral-500);
+  --gds-color-border: var(--gds-color-neutral-200);
+  --gds-color-primary: var(--gds-color-brand-600);
+  --gds-color-primary-hover: var(--gds-color-brand-700);
+  --gds-color-on-primary: var(--gds-color-neutral-0);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --gds-color-bg: var(--gds-color-neutral-950);
+    --gds-color-bg-subtle: var(--gds-color-neutral-900);
+    --gds-color-fg: var(--gds-color-neutral-50);
+    --gds-color-fg-muted: var(--gds-color-neutral-400);
+    --gds-color-border: var(--gds-color-neutral-700);
+    --gds-color-primary: var(--gds-color-brand-400);
+    --gds-color-primary-hover: var(--gds-color-brand-300);
+    --gds-color-on-primary: var(--gds-color-neutral-950);
+  }
+}
+
+[data-gds-theme="light"] {
+  --gds-color-bg: var(--gds-color-neutral-0);
+  --gds-color-bg-subtle: var(--gds-color-neutral-50);
+  --gds-color-fg: var(--gds-color-neutral-900);
+  --gds-color-fg-muted: var(--gds-color-neutral-500);
+  --gds-color-border: var(--gds-color-neutral-200);
+  --gds-color-primary: var(--gds-color-brand-600);
+  --gds-color-primary-hover: var(--gds-color-brand-700);
+  --gds-color-on-primary: var(--gds-color-neutral-0);
+}
+
+[data-gds-theme="dark"] {
+  --gds-color-bg: var(--gds-color-neutral-950);
+  --gds-color-bg-subtle: var(--gds-color-neutral-900);
+  --gds-color-fg: var(--gds-color-neutral-50);
+  --gds-color-fg-muted: var(--gds-color-neutral-400);
+  --gds-color-border: var(--gds-color-neutral-700);
+  --gds-color-primary: var(--gds-color-brand-400);
+  --gds-color-primary-hover: var(--gds-color-brand-300);
+  --gds-color-on-primary: var(--gds-color-neutral-950);
+}

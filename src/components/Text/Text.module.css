@@ -1,0 +1,60 @@
+.root {
+  margin: 0;
+  font-family: var(--gds-font-sans);
+  color: var(--gds-color-fg);
+}
+
+.display {
+  font-family: var(--gds-font-display);
+  font-size: var(--gds-font-size-4xl);
+  font-weight: var(--gds-font-weight-bold);
+  line-height: var(--gds-line-height-tight);
+  letter-spacing: -0.02em;
+}
+
+.title {
+  font-family: var(--gds-font-display);
+  font-size: var(--gds-font-size-3xl);
+  font-weight: var(--gds-font-weight-semibold);
+  line-height: var(--gds-line-height-tight);
+}
+
+.heading {
+  font-size: var(--gds-font-size-xl);
+  font-weight: var(--gds-font-weight-semibold);
+  line-height: var(--gds-line-height-snug);
+}
+
+.body {
+  font-size: var(--gds-font-size-md);
+  font-weight: var(--gds-font-weight-regular);
+  line-height: var(--gds-line-height-normal);
+}
+
+.label {
+  font-size: var(--gds-font-size-sm);
+  font-weight: var(--gds-font-weight-medium);
+  line-height: var(--gds-line-height-snug);
+}
+
+.caption {
+  font-size: var(--gds-font-size-xs);
+  font-weight: var(--gds-font-weight-regular);
+  line-height: var(--gds-line-height-normal);
+}
+
+.toneDefault {
+  color: var(--gds-color-fg);
+}
+
+.toneMuted {
+  color: var(--gds-color-fg-muted);
+}
+
+.toneBrand {
+  color: var(--gds-color-primary);
+}
+
+.toneDanger {
+  color: var(--gds-color-danger-500);
+}

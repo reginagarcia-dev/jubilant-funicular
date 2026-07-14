@@ -1,0 +1,52 @@
+export const tokens = {
+  color: {
+    brand: {
+      50: "var(--gds-color-brand-50)",
+      100: "var(--gds-color-brand-100)",
+      200: "var(--gds-color-brand-200)",
+      300: "var(--gds-color-brand-300)",
+      400: "var(--gds-color-brand-400)",
+      500: "var(--gds-color-brand-500)",
+      600: "var(--gds-color-brand-600)",
+      700: "var(--gds-color-brand-700)",
+      800: "var(--gds-color-brand-800)",
+      900: "var(--gds-color-brand-900)",
+    },
+    bg: "var(--gds-color-bg)",
+    bgSubtle: "var(--gds-color-bg-subtle)",
+    fg: "var(--gds-color-fg)",
+    fgMuted: "var(--gds-color-fg-muted)",
+    border: "var(--gds-color-border)",
+    primary: "var(--gds-color-primary)",
+    primaryHover: "var(--gds-color-primary-hover)",
+    onPrimary: "var(--gds-color-on-primary)",
+    danger: "var(--gds-color-danger-500)",
+  },
+  space: {
+    0: "var(--gds-space-0)",
+    1: "var(--gds-space-1)",
+    2: "var(--gds-space-2)",
+    3: "var(--gds-space-3)",
+    4: "var(--gds-space-4)",
+    5: "var(--gds-space-5)",
+    6: "var(--gds-space-6)",
+    8: "var(--gds-space-8)",
+    10: "var(--gds-space-10)",
+    12: "var(--gds-space-12)",
+    16: "var(--gds-space-16)",
+  },
+  radius: {
+    none: "var(--gds-radius-none)",
+    sm: "var(--gds-radius-sm)",
+    md: "var(--gds-radius-md)",
+    lg: "var(--gds-radius-lg)",
+    full: "var(--gds-radius-full)",
+  },
+  font: {
+    sans: "var(--gds-font-sans)",
+    display: "var(--gds-font-display)",
+    mono: "var(--gds-font-mono)",
+  },
+} as const;
+
+export type Tokens = typeof tokens;

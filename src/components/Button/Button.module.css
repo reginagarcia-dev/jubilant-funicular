@@ -1,0 +1,93 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gds-space-2);
+  margin: 0;
+  border: var(--gds-border-width) solid transparent;
+  border-radius: var(--gds-radius-md);
+  font-family: var(--gds-font-sans);
+  font-weight: var(--gds-font-weight-semibold);
+  line-height: var(--gds-line-height-tight);
+  cursor: pointer;
+  transition:
+    background-color var(--gds-duration-fast) var(--gds-easing-standard),
+    border-color var(--gds-duration-fast) var(--gds-easing-standard),
+    color var(--gds-duration-fast) var(--gds-easing-standard),
+    box-shadow var(--gds-duration-fast) var(--gds-easing-standard),
+    transform var(--gds-duration-fast) var(--gds-easing-standard);
+}
+
+.root:focus-visible {
+  outline: none;
+  box-shadow: var(--gds-focus-ring);
+}
+
+.root:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.root:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sm {
+  min-height: 2rem;
+  padding: var(--gds-space-1) var(--gds-space-3);
+  font-size: var(--gds-font-size-sm);
+}
+
+.md {
+  min-height: 2.5rem;
+  padding: var(--gds-space-2) var(--gds-space-4);
+  font-size: var(--gds-font-size-md);
+}
+
+.lg {
+  min-height: 3rem;
+  padding: var(--gds-space-3) var(--gds-space-5);
+  font-size: var(--gds-font-size-lg);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.primary {
+  background: var(--gds-color-primary);
+  color: var(--gds-color-on-primary);
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--gds-color-primary-hover);
+}
+
+.secondary {
+  background: transparent;
+  border-color: var(--gds-color-border);
+  color: var(--gds-color-fg);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--gds-color-bg-subtle);
+  border-color: var(--gds-color-neutral-300);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--gds-color-fg);
+}
+
+.ghost:hover:not(:disabled) {
+  background: var(--gds-color-bg-subtle);
+}
+
+.danger {
+  background: var(--gds-color-danger-500);
+  color: var(--gds-color-neutral-0);
+}
+
+.danger:hover:not(:disabled) {
+  background: var(--gds-color-danger-600);
+}
